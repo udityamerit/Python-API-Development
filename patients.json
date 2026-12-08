@@ -1,0 +1,114 @@
+{
+  "patients": [
+    {
+      "id": "P001",
+      "name": "Aarav Sharma",
+      "city": "Mumbai",
+      "age": 28,
+      "gender": "Male",
+      "height_cm": 175,
+      "weight_kg": 75,
+      "bmi": 24.49,
+      "bmi_verdict": "Normal weight"
+    },
+    {
+      "id": "P002",
+      "name": "Priya Patel",
+      "city": "Ahmedabad",
+      "age": 34,
+      "gender": "Female",
+      "height_cm": 162,
+      "weight_kg": 68,
+      "bmi": 25.91,
+      "bmi_verdict": "Overweight"
+    },
+    {
+      "id": "P003",
+      "name": "Rohan Verma",
+      "city": "Delhi",
+      "age": 22,
+      "gender": "Male",
+      "height_cm": 180,
+      "weight_kg": 58,
+      "bmi": 17.90,
+      "bmi_verdict": "Underweight"
+    },
+    {
+      "id": "P004",
+      "name": "Sneha Iyer",
+      "city": "Chennai",
+      "age": 41,
+      "gender": "Female",
+      "height_cm": 158,
+      "weight_kg": 82,
+      "bmi": 32.85,
+      "bmi_verdict": "Obesity"
+    },
+    {
+      "id": "P005",
+      "name": "Ananya Rao",
+      "city": "Bengaluru",
+      "age": 26,
+      "gender": "Female",
+      "height_cm": 168,
+      "weight_kg": 62,
+      "bmi": 21.97,
+      "bmi_verdict": "Normal weight"
+    },
+    {
+      "id": "P006",
+      "name": "Vikram Singh",
+      "city": "Jaipur",
+      "age": 45,
+      "gender": "Male",
+      "height_cm": 172,
+      "weight_kg": 88,
+      "bmi": 29.75,
+      "bmi_verdict": "Overweight"
+    },
+    {
+      "id": "P007",
+      "name": "Meera Nair",
+      "city": "Kochi",
+      "age": 23,
+      "gender": "Female",
+      "height_cm": 165,
+      "weight_kg": 50,
+      "bmi": 18.37,
+      "bmi_verdict": "Underweight"
+    },
+    {
+      "id": "P008",
+      "name": "Arjun Das",
+      "city": "Kolkata",
+      "age": 38,
+      "gender": "Male",
+      "height_cm": 178,
+      "weight_kg": 96,
+      "bmi": 30.30,
+      "bmi_verdict": "Obesity"
+    },
+    {
+      "id": "P009",
+      "name": "Kavya Reddy",
+      "city": "Hyderabad",
+      "age": 31,
+      "gender": "Female",
+      "height_cm": 160,
+      "weight_kg": 55,
+      "bmi": 21.48,
+      "bmi_verdict": "Normal weight"
+    },
+    {
+      "id": "P010",
+      "name": "Aditya Joshi",
+      "city": "Pune",
+      "age": 29,
+      "gender": "Male",
+      "height_cm": 183,
+      "weight_kg": 85,
+      "bmi": 25.38,
+      "bmi_verdict": "Overweight"
+    }
+  ]
+}
